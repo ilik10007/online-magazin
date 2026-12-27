@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVA WEAR — макет интернет-магазина</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="top-bar">БЕСПЛАТНАЯ ДОСТАВКА ОТ 5 000 ₽</div>
+
+  <header class="container">
+    <div class="header">
+      <a href="#" class="logo" data-page="home">NOVA WEAR</a>
+
+      <div class="search-bar">
+        <input type="text" placeholder="Поиск товаров...">
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#" data-page="catalog">Женщинам</a></li>
+        <li><a href="#" data-page="catalog">Мужчинам</a></li>
+        <li><a href="#" data-page="catalog">Аксессуары</a></li>
+        <li><a href="#" data-page="catalog">Новинки</a></li>
+      </ul>
+      <div class="header-icons">
+        <a href="#" data-page="wishlist" class="wishlist-link" title="Избранное">♡ <span class="wishlist-count">0</span></a>
+        <a href="#" onclick="return false;">♙</a>
+        <a href="#" data-page="cart">🛒</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ГЛАВНАЯ -->
+  <main id="page-home" class="page active">
+    <div class="container">
+      <section class="hero">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <span class="hero-badge">Новая коллекция · 2026</span>
+            <h1>NOVA WEAR<br>Стиль, который твой</h1>
+            <p class="hero-sub">Базовая одежда и актуальные новинки для повседневного гардероба. Простые формы, честные материалы, комфорт на каждый день.</p>
+            <div class="hero-actions">
+              <a href="#" class="btn" data-page="catalog">Смотреть коллекцию</a>
+              <a href="#" class="btn btn-outline" data-page="about">О бренде</a>
+            </div>
+            <ul class="hero-perks">
+              <li>Бесплатная доставка от 5 000 ₽</li>
+              <li>Возврат в течение 14 дней</li>
+              <li>Новые поступления каждую неделю</li>
+            </ul>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <div class="hero-card">
+              <div class="hero-card-img">
+                <img src="images/свитер_мягкий.jpg" alt="Новая коллекция NOVA WEAR">
+              </div>
+              <div class="hero-card-meta">
+                <span>NOVA ESSENTIALS</span>
+                <b>Осень / Зима 2026</b>
+              </div>
+            </div>
+            <div class="hero-chip hero-chip-1">Хит сезона</div>
+            <div class="hero-chip hero-chip-2">−20% на первый заказ</div>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-title">
+        <h2>Популярное сейчас</h2>
+        <a href="#" data-page="catalog">Смотреть всё</a>
+      </div>
+
+      <div class="product-grid">
+        <div class="product-card" data-page="product">
+          <div class="image-placeholder">
+            <span class="wish-icon">♡</span>
+            <img src="images/тренч_оверсайз.webp" alt="Тренч оверсайз">
+          </div>
+          <div class="product-info">
+            <div class="product-category">Верхняя одежда</div>
+            <div class="product-name">Тренч оверсайз</div>
+            <div class="product-price">8 990 ₽</div>
+          </div>
+        </div>
+
+        <div class="product-card" data-page="product">
+          <div class="image-placeholder">
+            <span class="wish-icon">♡</span>
+            <img src="images/кеды_классические.webp" alt="Кеды классические">
+          </div>
+          <div class="product-info">
+            <div class="product-category">Обувь</div>
+            <div class="product-name">Кеды классические</div>
+            <div class="product-price">5 990 ₽</div>
+          </div>
+        </div>
+
+        <div class="product-card" data-page="product">
+          <div class="image-placeholder">
+            <span class="wish-icon">♡</span>
+            <img src="images/сумка_на_плечо.jpg" alt="Сумка на плечо">
+          </div>
+          <div class="product-info">
+            <div class="product-category">Аксессуары</div>
+            <div class="product-name">Сумка на плечо</div>
+            <div class="product-price">4 990 ₽</div>
+          </div>
+        </div>
+
+        <div class="product-card" data-page="product">
+          <div class="image-placeholder">
+            <span class="wish-icon">♡</span>
+            <img src="images/свитер_оверсайз.jpg" alt="Свитер оверсайз">
+          </div>
+          <div class="product-info">
+            <div class="product-category">Трикотаж</div>
+            <div class="product-name">Свитер оверсайз</div>
+            <div class="product-price">3 990 ₽</div>
+          </div>
+        </div>
+      </div>
+
+      <section class="promo-banner">
+        <div>
+          <h2>Осень начинается с тебя</h2>
+          <p>Уютные образы, которые вдохновляют</p>
+        </div>
+        <a href="#" class="btn btn-outline" data-page="catalog">Открыть каталог</a>
+      </section>
+    </div>
+  </main>
+
+  <!-- КАТАЛОГ -->
+  <main id="page-catalog" class="page">
+    <div class="container">
+      <div class="catalog-header">
+        <div class="breadcrumbs">
+          <a href="#" data-page="home">Главная</a> / Каталог
+        </div>
+        <h1>Каталог одежды</h1>
+        <p>Найди вещи, которые подходят именно тебе</p>
+        <div class="catalog-controls">
+          <span>Показано 124 товара</span>
+          <span>Сортировка: популярные</span>
+        </div>
+      </div>
+
+      <div class="catalog-layout">
+        <aside class="filters">
+          <div class="filter-sidebar">
+            <div class="filter-group">
+              <h4>Категория</h4>
+              <label><input type="checkbox"> Верхняя одежда</label>
+              <label><input type="checkbox"> Футболки</label>
+              <label><input type="checkbox"> Брюки</label>
+              <label><input type="checkbox"> Обувь</label>
+              <label><input type="checkbox"> Аксессуары</label>
+            </div>
+
+            <div class="filter-group">
+              <h4>Цена</h4>
+              <label>От 1 000 ₽</label>
+            </div>
+
+            <div class="filter-group">
+              <h4>Размер</h4>
+              <div class="size-list">
+                <span>XS</span><span>S</span><span>M</span><span>L</span><span>XL</span>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <h4>Цвет</h4>
+              <label><input type="checkbox"> Белый</label>
+              <label><input type="checkbox"> Бежевый</label>
+              <label><input type="checkbox"> Чёрный</label>
+            </div>
+
+            <button class="btn" style="width:100%;">Применить фильтры</button>
+          </div>
+        </aside>
+
+        <div class="catalog-products">
+          <div class="product-grid">
+            <div class="product-card" data-page="product">
+              <div class="image-placeholder">
+                <span class="wish-icon">♡</span>
+                <img src="images/куртка_городская.webp" alt="Куртка городская">
+              </div>
+              <div class="product-info">
+                <div class="product-category">Верхняя одежда</div>
+                <div class="product-name">Куртка городская</div>
+                <div class="product-price">10 990 ₽</div>
+              </div>
+            </div>
+
+            <div class="product-card" data-page="product">
+              <div class="image-placeholder">
+                <span class="wish-icon">♡</span>
+                <img src="images/кросовки_базовые.jpeg" alt="Кроссовки базовые">
+              </div>
+              <div class="product-info">
+                <div class="product-category">Обувь</div>
+                <div class="product-name">Кроссовки базовые</div>
+                <div class="product-price">6 490 ₽</div>
+              </div>
+            </div>
+
+            <div class="product-card" data-page="product">
+              <div class="image-placeholder">
+                <span class="wish-icon">♡</span>
+                <img src="images/сумка_мини.jpeg" alt="Сумка мини">
+              </div>
+              <div class="product-info">
+                <div class="product-category">Аксессуары</div>
+                <div class="product-name">Сумка мини</div>
+                <div class="product-price">3 490 ₽</div>
+              </div>
+            </div>
+
+            <div class="product-card" data-page="product">
+              <div class="image-placeholder">
+                <span class="wish-icon">♡</span>
+                <img src="images/свитер_мягкий.jpg" alt="Свитер мягкий">
+              </div>
+              <div class="product-info">
+                <div class="product-category">Трикотаж</div>
+                <div class="product-name">Свитер мягкий</div>
+                <div class="product-price">4 490 ₽</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pagination">
+            <span>←</span>
+            <span class="active">1</span>
+            <span>2</span>
+            <span>3</span>
+            <span>4</span>
+            <span>5</span>
+            <span>→</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- КАРТОЧКА ТОВАРА -->
+  <main id="page-product" class="page">
+    <div class="container">
+      <div class="breadcrumbs" style="margin-top: 24px;">
+        <a href="#" data-page="home">Главная</a> /
+        <a href="#" data-page="catalog">Каталог</a> / Верхняя одежда
+      </div>
+
+      <div class="product-detail">
+        <div class="product-gallery">
+          <img src="images/тренч_оверсайз.webp" alt="Тренч оверсайз">
+        </div>
+
+        <div class="product-info-detail">
+          <div style="font-size:13px; color:#8b8b8b; letter-spacing:1px;">NOVA ESSENTIALS</div>
+          <h1>Тренч оверсайз</h1>
+          <div class="article">Артикул: NW-0248 · ★★★★★ (28 отзывов)</div>
+          <div class="price-large">8 990 ₽</div>
+
+          <p class="description">
+            Классический тренч свободного кроя. Лёгкий, комфортный и подходит для повседневных образов в прохладную погоду.
+          </p>
+
+          <div class="option-label">ЦВЕТ</div>
+          <div class="size-buttons color-block" style="margin-bottom:24px;">
+            <span style="background:#d4c5b0;">Бежевый</span>
+            <span>Чёрный</span>
+          </div>
+
+          <div class="option-label">РАЗМЕР</div>
+          <div class="size-buttons size-block">
+            <span>XS</span><span>S</span><span>M</span><span>L</span><span>XL</span>
+          </div>
+
+          <div class="option-label">Количество</div>
+          <div class="quantity-selector">
+            <button>−</button>
+            <span>1</span>
+            <button>+</button>
+          </div>
+
+          <div class="add-to-cart">
+            <button class="btn" data-page="cart">Добавить в корзину</button>
+            <button class="wishlist-btn">♡ В избранное</button>
+          </div>
+
+          <div class="delivery-info">
+            Доставка от 2 дней · Возврат в течение 14 дней<br>
+            Состав: 65% хлопок, 35% полиэстер
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- КОРЗИНА -->
+  <main id="page-cart" class="page">
+    <div class="container">
+      <div class="breadcrumbs" style="margin-top: 24px;">
+        <a href="#" data-page="home">Главная</a> / Корзина
+      </div>
+
+      <h1 style="font-size:36px; margin-bottom:8px;">Корзина</h1>
+      <p style="color:#6b6b6b; margin-bottom:32px;">Ваши покупки</p>
+
+      <div class="cart-layout">
+        <!-- [CART] Сюда рендерится корзина из script.js -->
+        <div class="cart-items" id="cart-items"></div>
+
+        <div class="cart-summary">
+          <h3>ИТОГО</h3>
+
+          <div class="summary-row">
+            <span id="cart-count-label">Товары (0)</span>
+            <span id="cart-subtotal">0 ₽</span>
+          </div>
+
+          <div class="summary-row">
+            <span>Доставка</span>
+            <span>Бесплатно</span>
+          </div>
+
+          <div class="promo-input">
+            <input type="text" placeholder="Введите промокод">
+            <button>Применить</button>
+          </div>
+
+          <div class="summary-row total">
+            <span>К оплате</span>
+            <span id="cart-total">0 ₽</span>
+          </div>
+
+          <div class="contact-form">
+            <h3>Контактные данные</h3>
+            <input type="text" placeholder="Имя и фамилия">
+            <input type="tel" placeholder="Телефон">
+            <input type="email" placeholder="Электронная почта">
+            <button class="btn">Перейти к оформлению</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ИЗБРАННОЕ -->
+  <main id="page-wishlist" class="page">
+    <div class="container">
+      <div class="breadcrumbs" style="margin-top: 24px;">
+        <a href="#" data-page="home">Главная</a> / Избранное
+      </div>
+
+      <h1 style="font-size:36px; margin-bottom:8px;">Избранное</h1>
+      <p style="color:#6b6b6b; margin-bottom:32px;">Товары, которые вы отметили сердечком</p>
+
+      <div id="wishlist-grid" class="product-grid"></div>
+
+      <div id="wishlist-empty" class="wishlist-empty" style="display:none;">
+        <p>В избранном пока ничего нет.</p>
+        <a href="#" class="btn" data-page="catalog">Перейти в каталог</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- О БРЕНДЕ -->
+  <main id="page-about" class="page">
+    <div class="container">
+      <div class="breadcrumbs" style="margin-top: 24px;">
+        <a href="#" data-page="home">Главная</a> / О бренде
+      </div>
+
+      <section class="about-hero">
+        <h1>О бренде NOVA WEAR</h1>
+        <p>Мы создаём одежду, в которой комфортно жить: простые формы, честные материалы и актуальный стиль на каждый день.</p>
+      </section>
+
+      <div class="about-stats">
+        <div class="about-stat"><b>2018</b><span>год основания бренда</span></div>
+        <div class="about-stat"><b>40+</b><span>городов доставки по России</span></div>
+        <div class="about-stat"><b>120 000</b><span>довольных покупателей</span></div>
+        <div class="about-stat"><b>4.9</b><span>средняя оценка качества</span></div>
+      </div>
+
+      <section class="about-section">
+        <h2>Наша миссия</h2>
+        <p>NOVA WEAR — это про свободу быть собой. Мы верим, что хорошая одежда не должна быть сложной: она должна быть удобной, долговечной и уместной в любой ситуации. Каждую коллекцию мы собираем так, чтобы вещи легко сочетались между собой и работали в базовом гардеробе.</p>
+      </section>
+
+      <section class="about-section">
+        <h2>Что для нас важно</h2>
+        <div class="about-values">
+          <div class="about-value"><h3>Качество</h3><p>Отбираем ткани и фурнитуру, проверяем каждую партию перед отправкой на склад.</p></div>
+          <div class="about-value"><h3>Комфорт</h3><p>Свободные посадки, мягкие материалы и продуманные детали — чтобы носить было приятно.</p></div>
+          <div class="about-value"><h3>Доступность</h3><p>Держим честные цены и делаем базовые вещи доступными для повседневного гардероба.</p></div>
+          <div class="about-value"><h3>Осознанность</h3><p>Выпускаем коллекции ограниченными тиражами и следим, чтобы вещи служили долго.</p></div>
+        </div>
+      </section>
+
+      <section class="about-section">
+        <h2>Как мы работаем</h2>
+        <ol class="about-steps">
+          <li><b>Идея и эскиз.</b> Дизайнеры продумывают силуэты и цветовые сочетания для будущего сезона.</li>
+          <li><b>Материалы.</b> Подбираем ткань, проверяем плотность, состав и поведение после стирки.</li>
+          <li><b>Производство.</b> Шьём на проверенных фабриках и контролируем качество на каждом этапе.</li>
+          <li><b>Доставка.</b> Отправляем заказы по всей России — от 2 дней, бесплатно от 5 000 ₽.</li>
+        </ol>
+      </section>
+
+      <section class="about-cta">
+        <div>
+          <h2>Хотите посмотреть коллекцию?</h2>
+          <p>Актуальные новинки и базовые вещи уже в каталоге.</p>
+        </div>
+        <a href="#" class="btn" data-page="catalog">Перейти в каталог</a>
+      </section>
+    </div>
+  </main>
+
+  <!-- ФУТЕР -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">NOVA WEAR</div>
+          <p class="footer-text">Современная одежда для тех, кто ценит стиль и комфорт.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>ПОКУПАТЕЛЯМ</h4>
+          <ul>
+            <li><a href="#" data-page="catalog">Доставка и оплата</a></li>
+            <li><a href="#" onclick="return false;">Возврат и обмен</a></li>
+            <li><a href="#" onclick="return false;">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>О КОМПАНИИ</h4>
+          <ul>
+            <li><a href="#" data-page="about">О бренде</a></li>
+            <li><a href="#" onclick="return false;">Вакансии</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>ПОДДЕРЖКА</h4>
+          <ul>
+            <li><a href="#" onclick="return false;">8 800 555 35 35</a></li>
+            <li><a href="#" onclick="return false;">support@novawear.ru</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 NOVA WEAR. Все права защищены.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
